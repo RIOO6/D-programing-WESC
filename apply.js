@@ -22,6 +22,7 @@ form.addEventListener('submit', async (event) => {
   }
 
   const applicant = {
+    password:String(formData.get('password')|| '').trim,
     name: String(formData.get('name') || '').trim(),
     email: String(formData.get('email') || '').trim().toLowerCase(),
     phone: String(formData.get('phone') || '').trim(),
