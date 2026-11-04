@@ -22,7 +22,6 @@ form.addEventListener('submit', async (event) => {
   }
 
   const applicant = {
-    password:String(formData.get('password')|| '').trim,
     name: String(formData.get('name') || '').trim(),
     email: String(formData.get('email') || '').trim().toLowerCase(),
     phone: String(formData.get('phone') || '').trim(),
@@ -34,13 +33,13 @@ form.addEventListener('submit', async (event) => {
       !emailPattern.test(applicant.email) || applicant.email.length > 254 ||
       applicant.phone.length < 7 || applicant.phone.length > 40 ||
       applicant.course.length < 2 || applicant.course.length > 160) {
-    status.textContent = 'Please check your name, email, phone number, and course.';
+    status.textContent = 'يرجى التحقق من الاسم والبريد الإلكتروني ورقم الهاتف والدورة.';
     status.className = 'form-status error';
     return;
   }
 
   submitButton.disabled = true;
-  submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending application...';
+  submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جارٍ إرسال الطلب...';
   status.textContent = '';
   status.className = 'form-status';
 
@@ -50,21 +49,21 @@ form.addEventListener('submit', async (event) => {
     if (error) {
       console.error('Application submission failed:', error.code, error.message);
       status.textContent = error.code === 'PGRST205'
-        ? 'Applications are temporarily unavailable. Please contact the training center.'
-        : 'Application could not be submitted. Please try again later.';
+        ? 'التقديم غير متاح مؤقتاً. يرجى التواصل مع مركز التدريب.'
+        : 'تعذّر إرسال الطلب. يرجى المحاولة لاحقاً.';
       status.classList.add('error');
     } else {
-      status.textContent = 'Application received. Our team will contact you soon.';
+      status.textContent = 'تم استلام طلبك. سيتواصل معك فريقنا قريباً.';
       status.classList.add('success');
       form.reset();
     }
   } catch (submissionError) {
     console.error('Application submission error:', submissionError);
-    status.textContent = 'Could not reach the database. Check your connection and try again.';
+    status.textContent = 'تعذّر الاتصال بقاعدة البيانات. تحقّق من اتصالك وحاول مجدداً.';
     status.classList.add('error');
   }
 
   /* Reset the form control even when Supabase returns an error. */
   submitButton.disabled = false;
-  submitButton.innerHTML = '<i class="fas fa-paper-plane"></i> Submit application';
+  submitButton.innerHTML = '<i class="fas fa-paper-plane"></i> إرسال الطلب';
 });

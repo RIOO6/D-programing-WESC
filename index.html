@@ -28,10 +28,14 @@
         <ul class="nav-links">
           <li><a href="#about">من نحن</a></li>
           <li><a href="#courses">الدورات</a></li>
+          <li><a href="#trainers">المدربون</a></li>
           <li><a href="#videos">الفيديوهات</a></li>
           <li><a href="#faq">الأسئلة الشائعة</a></li>
         </ul>
-        <a href="#courses" class="btn"><i class="fas fa-graduation-cap"></i> استكشف الدورات</a>
+        <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="primary-navigation">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+        <a href="#courses" class="btn nav-cta"><i class="fas fa-graduation-cap"></i> استكشف الدورات</a>
       </nav>
     </div>
   </header>
@@ -101,10 +105,19 @@
 
       <!-- Category Filter -->
       <div class="filter-buttons fade-in">
-        <button class="filter-btn active" data-filter="all">كل الدورات</button>
-        <button class="filter-btn" data-filter="tech">التقنية والبيانات</button>
-        <button class="filter-btn" data-filter="health">الصحة والسلامة</button>
-        <button class="filter-btn" data-filter="languages">اللغات</button>
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">كل الدورات</button>
+        <button class="filter-btn" type="button" data-filter="tech" aria-pressed="false">التقنية والبيانات</button>
+        <button class="filter-btn" type="button" data-filter="health" aria-pressed="false">الصحة والسلامة</button>
+        <button class="filter-btn" type="button" data-filter="languages" aria-pressed="false">اللغات</button>
+      </div>
+
+      <div class="course-tools fade-in">
+        <label class="course-search">
+          <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+          <span class="sr-only">ابحث في الدورات</span>
+          <input id="course-search" type="search" placeholder="ابحث عن دورة أو مهارة..." autocomplete="off">
+        </label>
+        <p id="course-count" class="course-count" role="status" aria-live="polite"></p>
       </div>
 
       <div class="courses-grid">
@@ -176,6 +189,45 @@
           </div>
         </div>
       </div>
+      <p class="course-empty" id="course-empty" hidden>لم نعثر على دورة تطابق بحثك. جرّب كلمة أخرى أو اختر «كل الدورات».</p>
+    </div>
+  </section>
+
+  <!-- TRAINERS SECTION -->
+  <section id="trainers" class="section-padding trainers-section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="eyebrow">إرشاد عملي بخبرة متخصصة</span>
+        <h2>مدربون يرافقونك في كل خطوة</h2>
+        <p>تعلّم من خبراء المسارات، وطبّق مهاراتك، واحصل على ملاحظات تساعدك على التقدّم.</p>
+      </div>
+      <div class="trainers-grid">
+        <a class="trainer-card fade-in" href="cybersecurity-essentials.html">
+          <span class="trainer-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></span>
+          <span class="trainer-label">التقنية والبيانات</span>
+          <h3>مدرب الأمن الرقمي</h3>
+          <p>تدريب موجّه على أساسيات الأمن السيبراني، والمراقبة الدفاعية، والتطبيق الآمن في المختبر.</p>
+          <span class="trainer-link">استكشف المسار <i class="fas fa-arrow-left" aria-hidden="true"></i></span>
+        </a>
+        <a class="trainer-card fade-in" href="data-analytics.html">
+          <span class="trainer-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
+          <span class="trainer-label">التقنية والبيانات</span>
+          <h3>مرشد تحليل البيانات</h3>
+          <p>إرشاد عملي في Python وSQL ولوحات المعلومات لبناء مشروع تطبيقي يعرض مهاراتك.</p>
+          <span class="trainer-link">استكشف المسار <i class="fas fa-arrow-left" aria-hidden="true"></i></span>
+        </a>
+        <a class="trainer-card fade-in" href="first-aid-nursing.html">
+          <span class="trainer-icon"><i class="fas fa-kit-medical" aria-hidden="true"></i></span>
+          <span class="trainer-label">الصحة والسلامة</span>
+          <h3>مدرب الرعاية والإسعافات</h3>
+          <p>تعلّم أساسيات الاستجابة الآمنة ورعاية المرضى عبر تمارين عملية ومواقف إرشادية.</p>
+          <span class="trainer-link">استكشف المسار <i class="fas fa-arrow-left" aria-hidden="true"></i></span>
+        </a>
+      </div>
+      <div class="trainer-note fade-in">
+        <i class="fas fa-lightbulb" aria-hidden="true"></i>
+        <p>تختلف خبرة المدرب ومواعيد الجلسات بحسب المسار والدفعة. تعرّف على التفاصيل عند اختيار الدورة.</p>
+      </div>
     </div>
   </section>
 
@@ -223,20 +275,20 @@
       </div>
       <div class="faq-container fade-in">
         <div class="faq-item">
-          <button class="faq-question">هل الدورات مباشرة أم مسجلة؟ <i class="fas fa-chevron-down"></i></button>
-          <div class="faq-answer">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">هل الدورات مباشرة أم مسجلة؟ <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="faq-answer" id="faq-answer-1">
             <p>نوفر الخيارين: ورش عمل مباشرة حضورياً أو عبر الإنترنت بإشراف مدربين، إلى جانب وحدات تعليمية مرنة تتقدم فيها حسب وقتك.</p>
           </div>
         </div>
         <div class="faq-item">
-          <button class="faq-question">هل أحصل على شهادة بعد إتمام الدورة؟ <i class="fas fa-chevron-down"></i></button>
-          <div class="faq-answer">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">هل أحصل على شهادة بعد إتمام الدورة؟ <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="faq-answer" id="faq-answer-2">
             <p>نعم، يحصل خريجو البرامج على شهادة معتمدة بعد إتمام المتطلبات والمشاريع التطبيقية.</p>
           </div>
         </div>
         <div class="faq-item">
-          <button class="faq-question">ما المتطلبات السابقة للتسجيل؟ <i class="fas fa-chevron-down"></i></button>
-          <div class="faq-answer">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">ما المتطلبات السابقة للتسجيل؟ <i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="faq-answer" id="faq-answer-3">
             <p>لا تتطلب معظم البرامج التمهيدية خبرة سابقة، بينما تحتاج بعض البرامج المتقدمة إلى معرفة أساسية بالمجال.</p>
           </div>
         </div>
@@ -262,34 +314,77 @@
   <script>
     // Scroll Reveal Animations (Intersection Observer)
     const observerOptions = { threshold: 0.15 };
-    const observer = new IntersectionObserver((entries) => {
+    const observer = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('visible');
         }
       });
-    }, observerOptions);
+    }, observerOptions) : null;
 
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    document.querySelectorAll('.fade-in').forEach(el => {
+      if (observer) observer.observe(el);
+      else el.classList.add('visible');
+    });
 
-    // 3. Course Filtering Logic
+    // Course filtering and search
     const filterButtons = document.querySelectorAll('.filter-btn');
     const courseCards = document.querySelectorAll('.course-card');
+    const courseSearch = document.querySelector('#course-search');
+    const courseCount = document.querySelector('#course-count');
+    const courseEmpty = document.querySelector('#course-empty');
+    let activeFilter = 'all';
+
+    const normalizeArabic = (value) => value
+      .toLocaleLowerCase('ar')
+      .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, '')
+      .trim();
+
+    const updateCourses = () => {
+      const query = normalizeArabic(courseSearch.value);
+      let visibleCount = 0;
+
+      courseCards.forEach(card => {
+        const matchesFilter = activeFilter === 'all' || card.dataset.category === activeFilter;
+        const matchesSearch = normalizeArabic(card.textContent).includes(query);
+        const isVisible = matchesFilter && matchesSearch;
+        card.hidden = !isVisible;
+        if (isVisible) visibleCount++;
+      });
+
+      courseCount.textContent = `الدورات المعروضة: ${visibleCount} من ${courseCards.length}`;
+      courseEmpty.hidden = visibleCount > 0;
+    };
 
     filterButtons.forEach(button => {
       button.addEventListener('click', () => {
-        filterButtons.forEach(btn => btn.classList.remove('active'));
-        button.classList.add('active');
-
-        const filterValue = button.getAttribute('data-filter');
-
-        courseCards.forEach(card => {
-          if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
+        filterButtons.forEach(btn => {
+          btn.classList.remove('active');
+          btn.setAttribute('aria-pressed', 'false');
         });
+        button.classList.add('active');
+        button.setAttribute('aria-pressed', 'true');
+        activeFilter = button.dataset.filter;
+        updateCourses();
+      });
+    });
+    courseSearch.addEventListener('input', updateCourses);
+    updateCourses();
+
+    // Responsive navigation
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+      menuToggle.setAttribute('aria-label', isExpanded ? 'فتح القائمة' : 'إغلاق القائمة');
+      navigation.classList.toggle('open', !isExpanded);
+    });
+    navigation.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'فتح القائمة');
+        navigation.classList.remove('open');
       });
     });
 
@@ -303,11 +398,13 @@
         
         faqItems.forEach(i => {
           i.classList.remove('active');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
           i.querySelector('.faq-answer').style.maxHeight = null;
         });
 
         if (!isOpen) {
           item.classList.add('active');
+          question.setAttribute('aria-expanded', 'true');
           const answer = item.querySelector('.faq-answer');
           answer.style.maxHeight = answer.scrollHeight + "px";
         }
