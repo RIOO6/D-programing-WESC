@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="استكشف برامج مركز ويكس للتدريب المستمر في مجالات الصحة والسلامة والتقنية واللغات.">
+  <title>الدورات التدريبية | مركز ويكس WESC</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="index.html" class="logo">
+          <img src="1767777850360.png" alt="شعار ويكس" class="logo-img">
+          <div><span>WESC</span> مركز التدريب<small>تعلّم. تطوّر. انطلق.</small></div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">عن المركز</a></li>
+          <li><a href="#courses">الدورات</a></li>
+        </ul>
+        <a href="#courses" class="btn"><i class="fas fa-graduation-cap"></i> استكشف الدورات</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">برامج مركز ويكس التدريبية</span>
+          <h1>اختر المجال الذي يواكب طموحك.</h1>
+          <p>تصفّح الدورات المتاحة، وتعرّف على محتوى كل برنامج ومدته قبل اختيار خطوتك التالية.</p>
+          <a href="#courses" class="btn"><i class="fas fa-arrow-left"></i> اكتشف مسارك</a>
+        </div>
+        <aside class="hero-panel" aria-label="مجالات الدورات">
+          <span class="hero-panel-label">مجالات متنوعة</span>
+          <h2>تعلّم مستمر بخطوات واضحة.</h2>
+          <div class="hero-check"><i class="fas fa-check-circle"></i> التقنية والبيانات</div>
+          <div class="hero-check"><i class="fas fa-check-circle"></i> الصحة والسلامة</div>
+          <div class="hero-check"><i class="fas fa-check-circle"></i> اللغات</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES AVAILABLE SECTION -->
+  <section id="courses" class="section-padding" style="background-color: #fff;">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>الدورات المتاحة</h2>
+        <p>اختر المسار الذي يواكب طموحك المهني</p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="filter-buttons fade-in">
+        <button class="filter-btn active" data-filter="all">كل الدورات</button>
+        <button class="filter-btn" data-filter="tech">التقنية والبيانات</button>
+        <button class="filter-btn" data-filter="health">الصحة والسلامة</button>
+        <button class="filter-btn" data-filter="languages">اللغات</button>
+      </div>
+
+      <div class="courses-grid">
+        <!-- Course 1 -->
+        <div class="course-card fade-in" data-category="tech">
+          <div class="course-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80" alt="أساسيات الأمن السيبراني">
+          </div>
+          <div class="course-content">
+            <span class="badge">التقنية والبيانات</span>
+            <h3>أساسيات الأمن السيبراني</h3>
+            <div class="course-meta"><span><i class="far fa-clock"></i> ٨ أسابيع</span><span><i class="fas fa-signal"></i> للمبتدئين</span></div>
+            <p>تعرّف على أمن الشبكات والاختراق الأخلاقي ومراقبة الثغرات من خلال تطبيقات ومختبرات عملية.</p>
+            <div class="course-footer">
+              <span style="font-weight: 700; color: var(--primary);">٨ أسابيع</span>
+              <a class="btn" href="cybersecurity-essentials.html">تفاصيل الدورة <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 2 -->
+        <div class="course-card fade-in" data-category="tech">
+          <div class="course-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="تحليل البيانات">
+          </div>
+          <div class="course-content">
+            <span class="badge">التقنية والبيانات</span>
+            <h3>معسكر تحليل البيانات</h3>
+            <div class="course-meta"><span><i class="far fa-clock"></i> ١٢ أسبوعاً</span><span><i class="fas fa-signal"></i> متوسط</span></div>
+            <p>تعلّم Python وSQL وPandas لتحويل البيانات إلى رؤى واضحة تساعد على اتخاذ القرار.</p>
+            <div class="course-footer">
+              <span style="font-weight: 700; color: var(--primary);">١٢ أسبوعاً</span>
+              <a class="btn" href="data-analytics.html">تفاصيل الدورة <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 3 -->
+        <div class="course-card fade-in" data-category="health">
+          <div class="course-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="الإسعافات الأولية والتمريض">
+          </div>
+          <div class="course-content">
+            <span class="badge">الصحة والسلامة</span>
+            <h3>أساسيات الإسعافات الأولية والتمريض</h3>
+            <div class="course-meta"><span><i class="far fa-clock"></i> ٦ أسابيع</span><span><i class="fas fa-signal"></i> للمبتدئين</span></div>
+            <p>اكتسب مهارات الاستجابة بثبات من خلال مواقف عملية في الإسعافات الأولية ورعاية المرضى والاستعداد للطوارئ.</p>
+            <div class="course-footer">
+              <span style="font-weight: 700; color: var(--primary);">٦ أسابيع</span>
+              <a class="btn" href="first-aid-nursing.html">تفاصيل الدورة <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 4 -->
+        <div class="course-card fade-in" data-category="languages">
+          <div class="course-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=600&q=80" alt="برنامج اللغة الإنجليزية">
+          </div>
+          <div class="course-content">
+            <span class="badge">اللغات</span>
+            <h3>برنامج اللغة الإنجليزية</h3>
+            <div class="course-meta"><span><i class="far fa-clock"></i> ١٠ أسابيع</span><span><i class="fas fa-signal"></i> جميع المستويات</span></div>
+            <p>طوّر لغتك الإنجليزية للدراسة والعمل والتواصل اليومي عبر تمارين المحادثة والكتابة بإشراف متخصصين.</p>
+            <div class="course-footer">
+              <span style="font-weight: 700; color: var(--primary);">١٠ أسابيع</span>
+              <a class="btn" href="english-language.html">تفاصيل الدورة <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <h3>مركز  ويس للتدريب المستمر | WESC</h3>
+      <p class="copyright">&copy; ٢٠٢٦ مركز  ويس للتدريب المستمر. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script>
+    const observerOptions = { threshold: 0.15 };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const courseCards = document.querySelectorAll('.course-card');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const filterValue = button.getAttribute('data-filter');
+
+        courseCards.forEach(card => {
+          if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+  </script>
+</body>
+</html>

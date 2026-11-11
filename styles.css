@@ -358,6 +358,133 @@
       font-size: 0.95rem;
     }
 
+    /* --- ABOUT PAGE --- */
+    .about-intro-grid {
+      display: grid;
+      grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.2fr);
+      align-items: start;
+      gap: 64px;
+    }
+
+    .about-eyebrow {
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .about-intro h2 {
+      color: var(--secondary);
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      line-height: 1.4;
+    }
+
+    .about-intro-copy {
+      color: var(--text-light);
+      font-size: 1.05rem;
+    }
+
+    .about-intro-copy p + p { margin-top: 16px; }
+
+    .focus-section { background: #fff; }
+
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .focus-card,
+    .facility-card,
+    .facility-note {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .focus-card {
+      padding: 30px;
+      transition: var(--transition);
+    }
+
+    .focus-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(8, 127, 112, 0.35);
+    }
+
+    .focus-icon {
+      display: grid;
+      width: 52px;
+      height: 52px;
+      margin-bottom: 20px;
+      place-items: center;
+      color: var(--primary);
+      background: #e7f3ee;
+      border-radius: 12px;
+      font-size: 1.35rem;
+    }
+
+    .focus-card h3,
+    .facility-card h3,
+    .facility-note h3 {
+      margin-bottom: 10px;
+      color: var(--secondary);
+      font-size: 1.2rem;
+    }
+
+    .focus-card p,
+    .facility-card p,
+    .facility-note p {
+      color: var(--text-light);
+    }
+
+    .facilities-section { background: var(--bg-light); }
+
+    .facility-layout {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .facility-card { padding: 25px; }
+
+    .facility-number {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--primary);
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .facility-note {
+      grid-column: 1 / -1;
+      padding: 24px 28px;
+      background: #e7f3ee;
+      border-color: transparent;
+    }
+
+    .facility-note h3 i { margin-left: 8px; color: var(--primary); }
+
+    .footer-contact {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      margin-top: 12px;
+      color: #d3ded9;
+    }
+
+    .footer-contact i { color: #8fc9ba; }
+    .footer-contact a { color: inherit; text-decoration: none; }
+    .footer-contact a:hover { color: #fff; }
+
+    .copyright {
+      margin-top: 24px;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
     /* --- COURSES SECTION & FILTER --- */
     .filter-buttons {
       display: flex;
@@ -711,6 +838,10 @@
       .hero { padding: 80px 0; }
       .hero-panel { max-width: 520px; }
       .logo small { display: none; }
+      .about-intro-grid { grid-template-columns: 1fr; gap: 22px; }
+      .focus-grid { grid-template-columns: 1fr; }
+      .facility-layout { grid-template-columns: 1fr; }
+      .facility-note { grid-column: auto; }
     }
     /* --- TOAST NOTIFICATIONS --- */
     .toast-container {
