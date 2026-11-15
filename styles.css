@@ -1100,3 +1100,135 @@
       .courses-page .section-padding { padding: 68px 0; }
       .courses-page .course-img-wrapper { height: 190px; }
     }
+
+    /* --- ABOUT PAGE VISUAL THEME --- */
+    .about-page {
+      --primary: #168df2;
+      --primary-hover: #0876d1;
+      --secondary: #0b1c34;
+      --accent: #16c9f3;
+      --bg-light: #f4f8fc;
+      --text: #334155;
+      --text-light: #64748b;
+      --border: #dce8f3;
+    }
+
+    .about-page header {
+      color: #fff;
+      background: linear-gradient(105deg, #218ff0 0%, #0879b8 56%, #07536c 100%);
+      box-shadow: 0 4px 18px rgba(8, 54, 91, 0.18);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+    }
+
+    .about-page .logo { color: #fff; }
+    .about-page .logo span { color: #b7f3ff; }
+    .about-page .logo small { color: rgba(255, 255, 255, 0.78); }
+    .about-page .nav-links a { color: rgba(255, 255, 255, 0.92); }
+    .about-page .nav-links a::after { background: var(--accent); }
+    .about-page .nav-links a:hover { color: #fff; }
+
+    .about-page .btn {
+      background: linear-gradient(110deg, #168df2, #0879cf);
+      border-radius: 999px;
+      box-shadow: 0 8px 22px rgba(16, 137, 229, 0.25);
+    }
+
+    .about-page .btn:hover {
+      box-shadow: 0 12px 26px rgba(16, 137, 229, 0.34);
+    }
+
+    .about-page .about-hero {
+      background:
+        linear-gradient(105deg, rgba(7, 24, 48, 0.96) 0%, rgba(12, 42, 75, 0.9) 54%, rgba(7, 91, 123, 0.78) 100%),
+        url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1600&q=80') center/cover;
+    }
+
+    .about-page .eyebrow {
+      gap: 0;
+      padding: 8px 16px;
+      color: #b7f3ff;
+      background: rgba(0, 174, 231, 0.12);
+      border: 1px solid rgba(22, 201, 243, 0.34);
+      border-radius: 999px;
+      letter-spacing: 0;
+    }
+
+    .about-page .eyebrow::before { display: none; }
+    .about-page .hero h1 { line-height: 1.24; }
+
+    .about-page .hero-panel {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(115, 205, 245, 0.24);
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(2, 13, 30, 0.2);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .about-page .hero-panel-label { color: #7ce5ff; }
+    .about-page .hero-panel h2 { font-family: 'Cairo', sans-serif; }
+    .about-page .hero-check i { color: var(--accent); }
+
+    .about-page .about-intro {
+      background: linear-gradient(180deg, #f8fbff 0%, #fff 100%);
+    }
+
+    .about-page .about-intro h2,
+    .about-page .section-title h2,
+    .about-page .focus-card h3,
+    .about-page .facility-card h3,
+    .about-page .facility-note h3 {
+      color: #102b4c;
+    }
+
+    .about-page .about-eyebrow { color: #0879cf; }
+    .about-page .focus-section { background: #fff; }
+    .about-page #environmental { background: #f4f8fc; }
+
+    .about-page .focus-card,
+    .about-page .facility-card,
+    .about-page .facility-note {
+      border-radius: 18px;
+      box-shadow: 0 12px 32px rgba(18, 54, 88, 0.07);
+    }
+
+    .about-page .focus-card:hover {
+      border-color: rgba(22, 141, 242, 0.42);
+      box-shadow: 0 20px 42px rgba(18, 54, 88, 0.12);
+    }
+
+    .about-page .focus-icon {
+      color: #0879cf;
+      background: #e8f5ff;
+      border-radius: 15px;
+    }
+
+    .about-page .facility-note {
+      background: #e8f5ff;
+      border-color: #d6ebfb;
+    }
+
+    .about-page .facilities-section {
+      background: linear-gradient(180deg, #f4f8fc, #eaf3fb);
+    }
+
+    .about-page .facility-number { color: #168df2; }
+    .about-page .facility-note h3 i { color: #168df2; }
+    .about-page .footer-contact i { color: #7ce5ff; }
+    .about-page footer { background: linear-gradient(110deg, #0b1c34, #102b4c); }
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+      .about-page nav { height: 72px; }
+      .about-page .nav-links { gap: 14px; }
+      .about-page .nav-links a { font-size: 0.84rem; }
+      .about-page .logo { gap: 8px; font-size: 0.9rem; }
+      .about-page .logo-img { height: 48px; }
+      .about-page nav > .btn { padding: 10px 16px; font-size: 0.88rem; }
+    }
+
+    @media (max-width: 768px) {
+      .about-page .about-hero { padding: 72px 0; }
+      .about-page .hero-panel { max-width: 100%; }
+      .about-page .section-padding { padding: 68px 0; }
+    }
