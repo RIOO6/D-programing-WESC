@@ -1,15 +1,14 @@
 
     /* --- CSS VARIABLES & RESET --- */
     :root {
-      --primary: #087f70;
-      --primary-hover: #06665b;
-      --secondary: #173b36;
-      --accent: #f2b765;
-      --bg-light: #f3f7f3;
-      --card-bg: #ffffff;
-      --text: #344943;
-      --text-light: #697c75;
-      --border: #dce7e1;
+      --primary: #168df2;
+      --primary-hover: #0876d1;
+      --secondary: #0b1c34;
+      --accent: #16c9f3;
+      --bg-light: #f4f8fc;
+      --text: #334155;
+      --text-light: #64748b;
+      --border: #dce8f3;
       --radius: 8px;
       --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
       --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
